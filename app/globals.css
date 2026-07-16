@@ -476,6 +476,7 @@ body {
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: var(--color-ink);
+  white-space: pre-line; /* 標題文案內含 \n 斷行（拾起遺落的靈感微光：/ 一場關於…） */
 }
 
 /* 金句底線 — 沙金筆刷感的暖色重點 */
@@ -516,7 +517,7 @@ body {
   color: var(--color-ink-muted);
 }
 
-/* 金句「進步不一定要很用力」— 內心的對話 · 手寫體微強調
+/* 金句「進步，不一定要很用力。」— 內心的對話 · 手寫體微強調
    不做誇張引言:順著左欄詩句行文,只用手寫字體 + 暖金色輕輕一提,
    像一句浮上心頭的自語,與背景那些外在留言泡泡形成內 / 外對照。 */
 .positioning-emphasis {
