@@ -4,9 +4,9 @@ import "./globals.css";
 const SITE_URL = "https://primestage.live";
 // 本頁的正式網址;需與 next.config.ts 的 basePath 一致。
 const PAGE_PATH = "/aboutus";
-const TITLE = "關於與神共舞｜輕知識直播互動平台";
+const TITLE = "關於與星共舞｜輕知識直播互動平台";
 const DESCRIPTION =
-  "與神共舞 Prime Stage — 輕知識直播互動平台。三大核心直播體驗，讓知識與陪伴更有感。Every interaction moves you forward.";
+  "與星共舞 Prime Stage — 輕知識直播互動平台。三大核心直播體驗，讓知識與陪伴更有感。Every interaction moves you forward.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${SITE_URL}${PAGE_PATH}`,
-    siteName: "與神共舞 Prime Stage",
+    siteName: "與星共舞 Prime Stage",
     title: TITLE,
     description: DESCRIPTION,
     locale: "zh_TW",

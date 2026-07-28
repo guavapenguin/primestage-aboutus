@@ -25,10 +25,10 @@ const CREATOR_LINE_URL = "https://lin.ee/61Qkh80";
 //  請以此處為準逐句校對後再上線。標點一律使用繁中全形（，、。？）。
 // ──────────────────────────────────────────────────────────────────────────
 const content = {
-  brand: "與神共舞",
+  brand: "與星共舞",
   hero: {
     eyebrow: "輕知識直播互動平台",
-    title: "關於與神共舞",
+    title: "關於與星共舞",
     tagline: "Every interaction moves you forward.",
     intro: "一個讓你透過直播互動，輕鬆獲得知識、靈感與溫暖陪伴的全新空間。",
     actions: [
@@ -41,7 +41,7 @@ const content = {
     heading: "拾起遺落的靈感微光：\n一場關於自我覺察的優雅漫步",
     lead: "這裡沒有神祕學，也沒有宗教的說教。",
     bodyBefore: [
-      "「與神共舞 Primestage」是你的精神主舞台，",
+      "「與星共舞 Primestage」是你的精神主舞台，",
       "讓每一次的靈感觸動，",
       "都成為你與內在力量共舞的開始。",
       "我們相信，",
@@ -61,7 +61,7 @@ const content = {
     eyebrow: "我們的起點",
     heading: "因為懂那種孤單，所以想圍一爐溫暖的火",
     body: [
-      "在這個資訊爆炸、人卻越來越孤單的年代，我們想打造一個有溫度的地方，讓知識不再冰冷，讓陪伴不只是口號。「與神共舞」將打破這種孤獨的修煉。",
+      "在這個資訊爆炸、人卻越來越孤單的年代，我們想打造一個有溫度的地方，讓知識不再冰冷，讓陪伴不只是口號。「與星共舞」將打破這種孤獨的修煉。",
       "我們相信，真正的成長不是一個人埋頭苦撐，而是在一次次真誠的互動裡，被理解、被接住，然後一起往前走。",
     ],
     link: "加入對話",
@@ -107,7 +107,7 @@ const content = {
   },
   footer: {
     tagline: "新世代輕知識 · 直播互動平台",
-    copyright: "© 2026 與神共舞 Prime Stage. All rights reserved.",
+    copyright: "© 2026 與星共舞 Prime Stage. All rights reserved.",
   },
 } as const;
 

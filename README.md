@@ -1,6 +1,6 @@
 # Prime Stage —「關於我們」頁
 
-與神共舞 Prime Stage 的品牌介紹頁，交付給網站承包廠商，預計掛載於：
+與星共舞 Prime Stage 的品牌介紹頁，交付給網站承包廠商，預計掛載於：
 
 > **https://primestage.live/aboutus**
 
@@ -115,7 +115,7 @@ const BASE_PATH = "/aboutus";   // 掛在網域根目錄請改為 ""
 
 ## 授權與素材
 
-- **程式碼與品牌素材**：© 2026 與神共舞 Prime Stage，版權所有。本倉庫僅供本專案之網站建置與維運使用，
+- **程式碼與品牌素材**：© 2026 與星共舞 Prime Stage，版權所有。本倉庫僅供本專案之網站建置與維運使用，
   不授予再散布、再利用或衍生其他用途之權利。
 - **標誌、照片、文案**（`public/logo-*.png`、`public/*-visual.jpg`、頁面文案）為 Prime Stage 品牌資產。
 - **芫荽 Iansui 字型**：採 SIL Open Font License 1.1，可商用。已 subset 為僅含金句 9 字（約 5 KB）。
