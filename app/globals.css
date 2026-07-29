@@ -477,7 +477,9 @@ body {
 
 .positioning-heading {
   margin: 0;
-  max-width: 28rem;
+  /* 31rem：第二行「一場關於自我覺察的優雅漫步」13 字在字級上限 2.25rem 下需 ~477px，
+     原本 28rem(448px) 會把「步」擠到第三行。加寬而不縮字級，維持標題份量。 */
+  max-width: 31rem;
   font-size: clamp(1.4rem, 3.1vw, 2.25rem);
   font-weight: 600;
   line-height: 1.5;
@@ -515,6 +517,7 @@ body {
   font-size: clamp(1.05rem, 1.6vw, 1.24rem);
   font-weight: 600;
   color: var(--color-ink);
+  white-space: pre-line; /* 引言內含 \n，依需求單原稿斷成兩行 */
 }
 
 /* 一般詩句行 */
@@ -667,6 +670,7 @@ body {
   font-weight: 700;
   line-height: 1.45;
   color: var(--color-ink);
+  white-space: pre-line; /* 標題文案內含 \n，斷在逗號處，避免「有感」兩字孤行 */
 }
 
 .services-sub {

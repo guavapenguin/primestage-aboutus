@@ -40,7 +40,8 @@ const content = {
     // ver 0716：標題及文字融入品牌名稱（heading 以 \n 斷行，搭配 CSS white-space: pre-line）。
     heading: "拾起遺落的靈感微光：\n一場關於自我覺察的優雅漫步",
     // ver 0729：全段改寫為「星辰／內在之星」意象（標題不變）。
-    lead: "與星共舞 Primestage 是你的精神主舞台，即將點亮你內在的獨特微光，",
+    // 斷行依需求單原稿，順帶避免「獨特微光，」被自然折行擠成孤行。
+    lead: "與星共舞 Primestage 是你的精神主舞台，\n即將點亮你內在的獨特微光，",
     bodyBefore: [
       "每個人都是一顆獨立運行的星辰，",
       "你心中那個充滿天賦、不被現實拉扯的理想狀態，",
@@ -69,7 +70,8 @@ const content = {
   },
   services: {
     eyebrow: "我們提供什麼",
-    heading: "三大核心直播體驗，讓知識與陪伴更有感",
+    // 斷在逗號處，避免自然折行把「有感」兩字孤零零留在第二行（搭配 CSS white-space: pre-line）。
+    heading: "三大核心直播體驗，\n讓知識與陪伴更有感",
     subheading: "每一次互動，都讓你更貼近自己想成為的樣子。",
     cards: [
       {
