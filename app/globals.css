@@ -265,12 +265,19 @@ body {
   animation: fade-up 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* ver 0729：eyebrow 併入 <h1> 成為主標下方的副標，需覆寫 .hero-title 的漸層挖字
+   （-webkit-text-fill-color: transparent）才不會整行透明。 */
 .hero-eyebrow {
-  margin: 0 0 1.1rem;
+  display: block;
+  margin: 1.15rem 0 0;
   font-size: clamp(0.72rem, 1.1vw, 0.9rem);
+  font-weight: 400;
   letter-spacing: 0.42em;
+  line-height: 1.7;
   text-transform: uppercase;
   color: oklch(0.82 0.07 285 / 0.8);
+  -webkit-text-fill-color: oklch(0.82 0.07 285 / 0.8);
+  text-shadow: none;
 }
 
 .hero-title {
@@ -581,6 +588,7 @@ body {
   line-height: 1.4;
   letter-spacing: 0.01em;
   color: var(--color-ink);
+  white-space: pre-line; /* ver 0729 標題文案內含 \n 斷行（不願你在浩瀚的宇宙裡，/ 獨自寂寞地閃爍。） */
 }
 
 .story-paragraph {

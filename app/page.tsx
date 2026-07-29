@@ -39,30 +39,30 @@ const content = {
   positioning: {
     // ver 0716：標題及文字融入品牌名稱（heading 以 \n 斷行，搭配 CSS white-space: pre-line）。
     heading: "拾起遺落的靈感微光：\n一場關於自我覺察的優雅漫步",
-    lead: "這裡沒有神祕學，也沒有宗教的說教。",
+    // ver 0729：全段改寫為「星辰／內在之星」意象（標題不變）。
+    lead: "與星共舞 Primestage 是你的精神主舞台，即將點亮你內在的獨特微光，",
     bodyBefore: [
-      "「與星共舞 Primestage」是你的精神主舞台，",
-      "讓每一次的靈感觸動，",
-      "都成為你與內在力量共舞的開始。",
-      "我們相信，",
-      "心中那個充滿天賦、",
-      "不被現實焦慮綁架的理想狀態，",
-      "就是你自己的「內在之神」。",
+      "每個人都是一顆獨立運行的星辰，",
+      "你心中那個充滿天賦、不被現實拉扯的理想狀態，",
+      "就是你本自具足的「內在之星」，",
+      "它不必是夜空中最亮的那顆，",
+      "卻擁有屬於自己的獨特軌道。",
     ],
     emphasis: "進步，不一定要很用力。",
     bodyAfter: [
-      "在這裡，你不需要扮演完美，也不需要被誰教導或開示。",
-      "我們一起聊天、一起提問、一起交換觀點，",
-      "在每一次共舞裡，找到一點新的理解，",
-      "在自己的節奏裡，讓思維一步步升級。",
+      "在這裡，你不需要扮演完美，",
+      "我們一起聊天、提問、交換觀點，",
+      "讓彼此的微光交織出意想不到的火花，",
+      "在共舞互動的節奏裡，讓思維一步步升級。",
     ],
   },
   story: {
     eyebrow: "我們的起點",
-    heading: "因為懂那種孤單，所以想圍一爐溫暖的火",
+    // ver 0729：標題與內文改寫為星空意象（heading 以 \n 斷行，搭配 CSS white-space: pre-line）。
+    heading: "不願你在浩瀚的宇宙裡，\n獨自寂寞地閃爍。",
     body: [
-      "在這個資訊爆炸、人卻越來越孤單的年代，我們想打造一個有溫度的地方，讓知識不再冰冷，讓陪伴不只是口號。「與星共舞」將打破這種孤獨的修煉。",
-      "我們相信，真正的成長不是一個人埋頭苦撐，而是在一次次真誠的互動裡，被理解、被接住，然後一起往前走。",
+      "在這個資訊爆炸、人卻越來越孤單的年代，我們想在無垠的夜空裡，打造一個能匯聚點點星光的地方。在「與星共舞」你不需要一個人的孤獨飛行。",
+      "真正的成長從不是各自埋頭苦撐，而是每個星軌交會時的真誠互動。你的頻率會被聽見，你的迷茫會被接住，然後帶著彼此的光芒，一起優雅地往前走。",
     ],
     link: "加入對話",
     href: PLATFORM_URL,
@@ -143,9 +143,14 @@ export default function AboutPage() {
             style={{ height: "auto" }}
             priority
           />
-          <p className="hero-eyebrow anim-fade-up-1">{content.hero.eyebrow}</p>
+          {/*
+            ver 0729：規格的 <H1> 是「關於與星共舞｜輕知識直播互動平台」一整句。
+            原本拆成 eyebrow <p> + <h1>，H1 只涵蓋前半；改為副標併入 <h1>，
+            全句成為單一標題（「｜」由換行承擔，不重複顯示分隔符號）。
+          */}
           <h1 id="hero-title" className="hero-title anim-fade-up-2">
             {content.hero.title}
+            <span className="hero-eyebrow">{content.hero.eyebrow}</span>
           </h1>
           <p className="hero-tagline anim-fade-up-3">{content.hero.tagline}</p>
           <p className="hero-intro anim-fade-up-4">{content.hero.intro}</p>
